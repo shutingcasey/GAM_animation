@@ -2,4 +2,4 @@ I am migrating over to Diversion to mitigate against potential GitHub LFS storag
 
 The current (in class assighment) version is available both on GitHub and Diversion:
 
-An invitation was also sent to the Diversion project repository (GAM) as a collaborator.
+An invitation was also sent to the Diversion project repository (GAM_ShutingHsu) as a collaborator.
